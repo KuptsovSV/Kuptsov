@@ -1,0 +1,7 @@
+﻿@using Kuptsov.Domain.Entities
+@model Cart
+
+
+<a class="navbar-text ms-auto" asp-controller="Cart" asp-action="Index">
+    $@Model.TotalPrice <i class="bi bi-cart"></i> (@Model.Count)
+</a>

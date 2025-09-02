@@ -1,0 +1,6 @@
+@Kuptsov.API_HostAddress = http://localhost:5250
+
+GET {{Kuptsov.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
